@@ -6,8 +6,8 @@ export default function Home() {
       <nav style={{ "position": 'fixed', "top": '0', "left": '0', "right": '0', "zIndex": '1000', "height": '64px', "background": 'rgba(31,78,121,0.97)', "backdropFilter": 'blur(12px)', "display": 'flex', "alignItems": 'center', "padding": '0 24px', "borderBottom": '1px solid rgba(255,255,255,0.08)' }}>
         <div style={{ "maxWidth": '1200px', "width": '100%', "margin": '0 auto', "display": 'flex', "alignItems": 'center', "justifyContent": 'space-between' }}>
           <div style={{ "display": 'flex', "alignItems": 'center', "gap": '10px' }}>
-            <div style={{ "width": '34px', "height": '34px', "background": 'linear-gradient(135deg, #ED7D31, #c76010)', "borderRadius": '9px', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0' }}>
-              <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><rect x="2" y="1" width="10" height="13" rx="2" fill="white"></rect><path d="M5 5h6M5 8h4" stroke="#ED7D31" strokeWidth="1.5" strokeLinecap="round"></path><circle cx="13" cy="13" r="4" fill="#70AD47"></circle><path d="M11.5 13l1 1 2.5-2" stroke="white" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"></path></svg>
+            <div style={{ "width": '44px', "height": '44px', "background": 'white', "borderRadius": '50%', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0', "padding": '3px' }}>
+              <img src="/logo-cuentaclara.png" alt="Logo CuentaClara" style={{ "width": '100%', "height": '100%', "objectFit": 'contain' }} />
             </div>
             <span style={{ "fontSize": '18px', "fontWeight": '800', "color": 'white', "letterSpacing": '-0.5px' }}>CuentaClara</span>
           </div>
@@ -464,8 +464,8 @@ export default function Home() {
         <div style={{ "maxWidth": '1200px', "margin": '0 auto', "display": 'flex', "justifyContent": 'space-between', "alignItems": 'center', "flexWrap": 'wrap', "gap": '24px' }}>
           <div>
             <div style={{ "display": 'flex', "alignItems": 'center', "gap": '10px', "marginBottom": '10px' }}>
-              <div style={{ "width": '30px', "height": '30px', "background": 'linear-gradient(135deg, #ED7D31, #c76010)', "borderRadius": '7px', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0' }}>
-                <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><rect x="2" y="1" width="10" height="13" rx="2" fill="white"></rect><path d="M5 5h6M5 8h4" stroke="#ED7D31" strokeWidth="1.5" strokeLinecap="round"></path></svg>
+              <div style={{ "width": '40px', "height": '40px', "background": 'white', "borderRadius": '50%', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0', "padding": '3px' }}>
+                <img src="/logo-cuentaclara.png" alt="Logo CuentaClara" style={{ "width": '100%', "height": '100%', "objectFit": 'contain' }} />
               </div>
               <span style={{ "fontSize": '16px', "fontWeight": '800', "color": 'white', "letterSpacing": '-0.3px' }}>CuentaClara</span>
             </div>
