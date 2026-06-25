@@ -6,7 +6,7 @@ export default function Home() {
       <nav style={{ "position": 'fixed', "top": '0', "left": '0', "right": '0', "zIndex": '1000', "height": '64px', "background": 'rgba(31,78,121,0.97)', "backdropFilter": 'blur(12px)', "display": 'flex', "alignItems": 'center', "padding": '0 24px', "borderBottom": '1px solid rgba(255,255,255,0.08)' }}>
         <div style={{ "maxWidth": '1200px', "width": '100%', "margin": '0 auto', "display": 'flex', "alignItems": 'center', "justifyContent": 'space-between' }}>
           <div style={{ "display": 'flex', "alignItems": 'center', "gap": '10px' }}>
-            <div style={{ "width": '44px', "height": '44px', "background": 'white', "borderRadius": '50%', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0', "padding": '3px' }}>
+            <div style={{ "width": '52px', "height": '52px', "background": 'white', "borderRadius": '50%', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "flexShrink": '0', "padding": '4px', "boxShadow": '0 2px 10px rgba(0,0,0,0.18)' }}>
               <img src="/logo-cuentaclara.png" alt="Logo CuentaClara" style={{ "width": '100%', "height": '100%', "objectFit": 'contain' }} />
             </div>
             <span style={{ "fontSize": '18px', "fontWeight": '800', "color": 'white', "letterSpacing": '-0.5px' }}>CuentaClara</span>
@@ -445,7 +445,9 @@ export default function Home() {
         <div style={{ "position": 'absolute', "top": '-80px', "left": '-80px', "width": '280px', "height": '280px', "borderRadius": '50%', "background": 'radial-gradient(circle, rgba(112,173,71,0.14) 0%, transparent 70%)', "pointerEvents": 'none' }}></div>
         <div style={{ "position": 'absolute', "bottom": '-60px', "right": '-60px', "width": '240px', "height": '240px', "borderRadius": '50%', "background": 'radial-gradient(circle, rgba(237,125,49,0.14) 0%, transparent 70%)', "pointerEvents": 'none' }}></div>
         <div style={{ "maxWidth": '660px', "margin": '0 auto', "position": 'relative', "zIndex": '1' }}>
-          <div style={{ "fontSize": '52px', "marginBottom": '22px' }}>🚀</div>
+          <div style={{ "width": '128px', "height": '128px', "background": 'white', "borderRadius": '50%', "display": 'flex', "alignItems": 'center', "justifyContent": 'center', "margin": '0 auto 26px', "padding": '10px', "boxShadow": '0 18px 50px rgba(0,0,0,0.35)' }}>
+            <img src="/logo-cuentaclara.png" alt="Logo CuentaClara" style={{ "width": '100%', "height": '100%', "objectFit": 'contain' }} />
+          </div>
           <h2 style={{ "fontSize": 'clamp(34px, 5vw, 56px)', "fontWeight": '900', "color": 'white', "letterSpacing": '-1.5px', "marginBottom": '16px', "lineHeight": '1.1' }}>Tu bodega (y tus Yapes)<br />merecen orden.</h2>
           <p style={{ "fontSize": '19px', "color": 'rgba(255,255,255,0.72)', "maxWidth": '500px', "margin": '0 auto 40px', "lineHeight": '1.6' }}>Descarga CuentaClara gratis. En 2 minutos ya estás escaneando tu primera factura.</p>
           <a href="#" style={{ "display": 'inline-flex', "alignItems": 'center', "gap": '12px', "background": '#111827', "color": 'white', "textDecoration": 'none', "padding": '16px 28px', "borderRadius": '14px', "border": '1.5px solid rgba(255,255,255,0.15)', "fontWeight": '700', "marginBottom": '20px' }}>
